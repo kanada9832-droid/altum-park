@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-graphite: #0F1112;
+  --color-graphite-elevated: #171A1D;
+  --color-graphite-border: #272B30;
+  --color-alabaster: #F4F1EC;
+  --color-alabaster-card: #FAF8F4;
+  --color-alabaster-border: #DDD7CD;
+  --color-ink: #16181A;
+  --color-ink-muted: #52575E;
+  --color-brass: #C9A46A;
+  --color-brass-soft: #DFC394;
+}
+
+:root {
+  color-scheme: dark light;
+  --surface-dark: #0F1112;
+  --surface-light: #F4F1EC;
+  --accent-brass: #C9A46A;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+  overflow-x: clip;
+  background-color: #0F1112;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  background-color: #0F1112;
+  color: #F4F1EC;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: rgba(201, 164, 106, 0.28);
+  color: inherit;
+}
+
+/* WCAG 2.4.11: Focus never obscured by fixed header */
+:target,
+section[id],
+:focus {
+  scroll-margin-top: 84px;
+}
+
+:focus-visible {
+  outline: 2px solid #C9A46A;
+  outline-offset: 2px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Guaranteed iOS Safari no-zoom protection on all form fields */
+input,
+textarea,
+select {
+  font-size: 16px;
+  caret-color: #C9A46A;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0F1112;
+}
+::-webkit-scrollbar-thumb {
+  background: #2C3036;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A46A;
+}
+
+/* Architectural SVG floorplan crisp rendering */
+.floorplan-svg-img {
+  filter: contrast(1.06);
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

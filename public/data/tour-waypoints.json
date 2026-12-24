@@ -1,0 +1,1031 @@
+{
+  "apt-23": {
+    "id": "apt-23",
+    "lot": "21.07",
+    "floor": 23,
+    "panoramaRotationY": 0.0,
+    "dollhousePos": [
+      8.4,
+      9.0,
+      9.6
+    ],
+    "dollhouseTarget": [
+      0.0,
+      0.5,
+      -0.4
+    ],
+    "aspect": 1.247,
+    "walls2d": [
+      [
+        [
+          0.0104,
+          0.9805
+        ],
+        [
+          0.0104,
+          0.3442
+        ]
+      ],
+      [
+        [
+          0.0104,
+          0.3442
+        ],
+        [
+          0.7812,
+          0.3442
+        ]
+      ],
+      [
+        [
+          0.7812,
+          0.3442
+        ],
+        [
+          0.7812,
+          0.0195
+        ]
+      ],
+      [
+        [
+          0.7812,
+          0.0195
+        ],
+        [
+          0.9896,
+          0.0195
+        ]
+      ],
+      [
+        [
+          0.9896,
+          0.0195
+        ],
+        [
+          0.9896,
+          0.9805
+        ]
+      ],
+      [
+        [
+          0.0104,
+          0.5481
+        ],
+        [
+          0.6615,
+          0.5481
+        ]
+      ],
+      [
+        [
+          0.6615,
+          0.9805
+        ],
+        [
+          0.6615,
+          0.3442
+        ]
+      ],
+      [
+        [
+          0.3417,
+          0.9805
+        ],
+        [
+          0.3417,
+          0.6519
+        ]
+      ],
+      [
+        [
+          0.3417,
+          0.6519
+        ],
+        [
+          0.6615,
+          0.6519
+        ]
+      ],
+      [
+        [
+          0.4844,
+          0.5481
+        ],
+        [
+          0.4844,
+          0.3442
+        ]
+      ]
+    ],
+    "glass2d": [
+      [
+        [
+          0.0104,
+          0.9805
+        ],
+        [
+          0.9896,
+          0.9805
+        ]
+      ]
+    ],
+    "stops": [
+      {
+        "id": "dining",
+        "nameRu": "Кухня и столовая",
+        "nameEn": "Kitchen & Dining",
+        "materialsRu": "Орех, мрамор Calacatta, дуб «ёлочка»",
+        "materialsEn": "Walnut veneer, Calacatta marble, oak herringbone",
+        "area": 15.8,
+        "pos": [
+          3.25,
+          1.55,
+          -1.65
+        ],
+        "target": [
+          2.95,
+          1.15,
+          2.2
+        ],
+        "mapPos": [
+          0.8385,
+          0.4481
+        ],
+        "mapTarget": [
+          0.8073,
+          0.9481
+        ]
+      },
+      {
+        "id": "window",
+        "nameRu": "Панорамное окно на парк",
+        "nameEn": "Panoramic Park Window",
+        "materialsRu": "Тройной стеклопакет, вид на 23 этаже",
+        "materialsEn": "Triple-glazed curtain wall, 23rd-floor park view",
+        "area": 15.8,
+        "pos": [
+          2.35,
+          1.55,
+          0.85
+        ],
+        "target": [
+          1.6,
+          1.35,
+          4.8
+        ],
+        "mapPos": [
+          0.7448,
+          0.7727
+        ],
+        "mapTarget": [
+          0.6667,
+          1.2857
+        ]
+      },
+      {
+        "id": "lounge",
+        "nameRu": "Гостиная-лаунж",
+        "nameEn": "Media Lounge",
+        "materialsRu": "Букле, травертин, шпон ореха",
+        "materialsEn": "Ivory boucle, warm travertine, walnut millwork",
+        "area": 9.4,
+        "pos": [
+          -0.65,
+          1.5,
+          2.05
+        ],
+        "target": [
+          1.35,
+          1.18,
+          1.15
+        ],
+        "mapPos": [
+          0.4323,
+          0.9286
+        ],
+        "mapTarget": [
+          0.6406,
+          0.8117
+        ]
+      },
+      {
+        "id": "foyer",
+        "nameRu": "Прихожая и гардероб",
+        "nameEn": "Foyer & Wardrobe",
+        "materialsRu": "Крупноформатный мрамор, встроенный орех",
+        "materialsEn": "Large-format marble, bespoke walnut joinery",
+        "area": 6.8,
+        "pos": [
+          3.7,
+          1.55,
+          -4.15
+        ],
+        "target": [
+          2.95,
+          1.25,
+          -0.2
+        ],
+        "mapPos": [
+          0.8854,
+          0.1234
+        ],
+        "mapTarget": [
+          0.8073,
+          0.6364
+        ]
+      },
+      {
+        "id": "bedroom",
+        "nameRu": "Мастер-спальня",
+        "nameEn": "Master Bedroom",
+        "materialsRu": "Реечный орех, натуральный лён, тёплый свет",
+        "materialsEn": "Fluted walnut, natural linen, warm globe lamps",
+        "area": 11.9,
+        "pos": [
+          -1.95,
+          1.5,
+          1.85
+        ],
+        "target": [
+          -4.0,
+          1.05,
+          0.85
+        ],
+        "mapPos": [
+          0.2969,
+          0.9026
+        ],
+        "mapTarget": [
+          0.0833,
+          0.7727
+        ]
+      },
+      {
+        "id": "bath",
+        "nameRu": "Ванная комната",
+        "nameEn": "Main Bathroom",
+        "materialsRu": "Мрамор Calacatta, латунь, зеркало с подсветкой",
+        "materialsEn": "Calacatta marble, brushed brass, backlit mirror",
+        "area": 4.4,
+        "pos": [
+          -1.55,
+          1.52,
+          -0.48
+        ],
+        "target": [
+          -0.95,
+          1.05,
+          -1.85
+        ],
+        "mapPos": [
+          0.3385,
+          0.6
+        ],
+        "mapTarget": [
+          0.401,
+          0.4221
+        ]
+      }
+    ]
+  },
+  "apt-35": {
+    "id": "apt-35",
+    "lot": "32.01",
+    "floor": 35,
+    "panoramaRotationY": 3.1416,
+    "dollhousePos": [
+      10.5,
+      12.6,
+      -13.8
+    ],
+    "dollhouseTarget": [
+      0.0,
+      0.5,
+      -0.2
+    ],
+    "aspect": 1.5,
+    "walls2d": [
+      [
+        [
+          0.0139,
+          0.5208
+        ],
+        [
+          0.0139,
+          0.0208
+        ]
+      ],
+      [
+        [
+          0.0139,
+          0.5208
+        ],
+        [
+          0.1389,
+          0.5208
+        ]
+      ],
+      [
+        [
+          0.1389,
+          0.5208
+        ],
+        [
+          0.1389,
+          0.9792
+        ]
+      ],
+      [
+        [
+          0.1389,
+          0.9792
+        ],
+        [
+          0.5208,
+          0.9792
+        ]
+      ],
+      [
+        [
+          0.5208,
+          0.9792
+        ],
+        [
+          0.5208,
+          0.7083
+        ]
+      ],
+      [
+        [
+          0.5208,
+          0.7083
+        ],
+        [
+          0.9861,
+          0.7083
+        ]
+      ],
+      [
+        [
+          0.9861,
+          0.7083
+        ],
+        [
+          0.9861,
+          0.0208
+        ]
+      ],
+      [
+        [
+          0.2708,
+          0.9792
+        ],
+        [
+          0.2708,
+          0.0208
+        ]
+      ],
+      [
+        [
+          0.7292,
+          0.6042
+        ],
+        [
+          0.7292,
+          0.0208
+        ]
+      ],
+      [
+        [
+          0.3958,
+          0.6042
+        ],
+        [
+          0.7292,
+          0.6042
+        ]
+      ],
+      [
+        [
+          0.3958,
+          0.9167
+        ],
+        [
+          0.3958,
+          0.6042
+        ]
+      ],
+      [
+        [
+          0.7292,
+          0.5208
+        ],
+        [
+          0.9861,
+          0.5208
+        ]
+      ],
+      [
+        [
+          0.1389,
+          0.7448
+        ],
+        [
+          0.2708,
+          0.7448
+        ]
+      ]
+    ],
+    "glass2d": [
+      [
+        [
+          0.0139,
+          0.0208
+        ],
+        [
+          0.9861,
+          0.0208
+        ]
+      ]
+    ],
+    "stops": [
+      {
+        "id": "living",
+        "nameRu": "Панорамная гостиная",
+        "nameEn": "Panoramic Living Room",
+        "materialsRu": "Дуб «ёлочка», букле, травертин, шпон ореха",
+        "materialsEn": "Oak herringbone, boucle, travertine, walnut",
+        "area": 39.2,
+        "pos": [
+          -1.35,
+          1.58,
+          0.35
+        ],
+        "target": [
+          -1.35,
+          1.22,
+          -3.8
+        ],
+        "mapPos": [
+          0.4062,
+          0.4948
+        ],
+        "mapTarget": [
+          0.4062,
+          0.0625
+        ]
+      },
+      {
+        "id": "window",
+        "nameRu": "Вид на Москву-реку",
+        "nameEn": "Moskva River Panorama",
+        "materialsRu": "14-метровая линия остекления, 35 этаж",
+        "materialsEn": "14m floor-to-ceiling glazing, 35th-floor view",
+        "area": 39.2,
+        "pos": [
+          0.25,
+          1.58,
+          -1.85
+        ],
+        "target": [
+          0.45,
+          1.45,
+          -7.5
+        ],
+        "mapPos": [
+          0.5174,
+          0.2656
+        ],
+        "mapTarget": [
+          0.5312,
+          -0.3229
+        ]
+      },
+      {
+        "id": "dining",
+        "nameRu": "Столовая и кухня",
+        "nameEn": "Dining & Chef Kitchen",
+        "materialsRu": "Мрамор Calacatta, матовый орех, латунь",
+        "materialsEn": "Calacatta marble, matte walnut, brushed brass",
+        "area": 39.2,
+        "pos": [
+          2.55,
+          1.58,
+          -3.35
+        ],
+        "target": [
+          0.85,
+          1.18,
+          0.95
+        ],
+        "mapPos": [
+          0.6771,
+          0.1094
+        ],
+        "mapTarget": [
+          0.559,
+          0.5573
+        ]
+      },
+      {
+        "id": "foyer",
+        "nameRu": "Прихожая и гардеробная",
+        "nameEn": "Foyer & Walk-in Closet",
+        "materialsRu": "Мраморный пол, система хранения из ореха",
+        "materialsEn": "Marble flooring, bespoke walnut wardrobe room",
+        "area": 12.4,
+        "pos": [
+          -2.42,
+          1.56,
+          4.15
+        ],
+        "target": [
+          -1.2,
+          1.35,
+          -1.5
+        ],
+        "mapPos": [
+          0.3319,
+          0.8906
+        ],
+        "mapTarget": [
+          0.4167,
+          0.3021
+        ]
+      },
+      {
+        "id": "guest",
+        "nameRu": "Вторая спальня / кабинет",
+        "nameEn": "Second Suite / Study",
+        "materialsRu": "Светлый дуб, лён, приватный санузел",
+        "materialsEn": "Warm oak, natural linen, private en-suite bath",
+        "area": 17.8,
+        "pos": [
+          4.05,
+          1.54,
+          -0.35
+        ],
+        "target": [
+          6.15,
+          1.15,
+          -2.75
+        ],
+        "mapPos": [
+          0.7812,
+          0.4219
+        ],
+        "mapTarget": [
+          0.9271,
+          0.1719
+        ]
+      },
+      {
+        "id": "master",
+        "nameRu": "Мастер-спальня",
+        "nameEn": "Master Suite",
+        "materialsRu": "Реечный орех, мягкий лён, вид на центр",
+        "materialsEn": "Fluted walnut, soft linen, city-center river view",
+        "area": 19.6,
+        "pos": [
+          -3.85,
+          1.54,
+          -0.25
+        ],
+        "target": [
+          -6.05,
+          1.12,
+          -2.45
+        ],
+        "mapPos": [
+          0.2326,
+          0.4323
+        ],
+        "mapTarget": [
+          0.0799,
+          0.2031
+        ]
+      },
+      {
+        "id": "bath",
+        "nameRu": "Мастер-ванная",
+        "nameEn": "Master Bathroom",
+        "materialsRu": "Мрамор Calacatta, душ walk-in, подсветка зеркал",
+        "materialsEn": "Calacatta marble, walk-in rain shower, backlit mirror",
+        "area": 6.6,
+        "pos": [
+          -4.18,
+          1.54,
+          0.35
+        ],
+        "target": [
+          -4.38,
+          1.12,
+          2.1
+        ],
+        "mapPos": [
+          0.2097,
+          0.4948
+        ],
+        "mapTarget": [
+          0.1958,
+          0.6771
+        ]
+      }
+    ]
+  },
+  "apt-65": {
+    "id": "apt-65",
+    "lot": "63.03",
+    "floor": 65,
+    "panoramaRotationY": -1.0053,
+    "dollhousePos": [
+      14.8,
+      15.2,
+      15.6
+    ],
+    "dollhouseTarget": [
+      0.2,
+      0.5,
+      0.4
+    ],
+    "aspect": 1.754,
+    "walls2d": [
+      [
+        [
+          0.01,
+          0.9825
+        ],
+        [
+          0.01,
+          0.3684
+        ]
+      ],
+      [
+        [
+          0.01,
+          0.3684
+        ],
+        [
+          0.37,
+          0.3684
+        ]
+      ],
+      [
+        [
+          0.37,
+          0.3684
+        ],
+        [
+          0.37,
+          0.1842
+        ]
+      ],
+      [
+        [
+          0.37,
+          0.1842
+        ],
+        [
+          0.59,
+          0.1842
+        ]
+      ],
+      [
+        [
+          0.59,
+          0.1842
+        ],
+        [
+          0.59,
+          0.0175
+        ]
+      ],
+      [
+        [
+          0.59,
+          0.0175
+        ],
+        [
+          0.964,
+          0.0175
+        ]
+      ],
+      [
+        [
+          0.01,
+          0.5833
+        ],
+        [
+          0.5925,
+          0.5833
+        ]
+      ],
+      [
+        [
+          0.175,
+          0.9825
+        ],
+        [
+          0.175,
+          0.5833
+        ]
+      ],
+      [
+        [
+          0.34,
+          0.9825
+        ],
+        [
+          0.34,
+          0.5833
+        ]
+      ],
+      [
+        [
+          0.5075,
+          0.9825
+        ],
+        [
+          0.5075,
+          0.5833
+        ]
+      ],
+      [
+        [
+          0.6875,
+          0.4781
+        ],
+        [
+          0.9775,
+          0.4781
+        ]
+      ],
+      [
+        [
+          0.6875,
+          0.4781
+        ],
+        [
+          0.6875,
+          0.0175
+        ]
+      ],
+      [
+        [
+          0.6875,
+          0.1842
+        ],
+        [
+          0.9725,
+          0.1842
+        ]
+      ],
+      [
+        [
+          0.1375,
+          0.5833
+        ],
+        [
+          0.1375,
+          0.3684
+        ]
+      ],
+      [
+        [
+          0.4775,
+          0.4693
+        ],
+        [
+          0.59,
+          0.4693
+        ]
+      ]
+    ],
+    "glass2d": [
+      [
+        [
+          0.01,
+          0.9825
+        ],
+        [
+          0.958,
+          0.9825
+        ]
+      ],
+      [
+        [
+          0.958,
+          0.9825
+        ],
+        [
+          0.984,
+          0.6404
+        ]
+      ],
+      [
+        [
+          0.984,
+          0.6404
+        ],
+        [
+          0.986,
+          0.3421
+        ]
+      ],
+      [
+        [
+          0.986,
+          0.3421
+        ],
+        [
+          0.964,
+          0.0175
+        ]
+      ]
+    ],
+    "stops": [
+      {
+        "id": "living",
+        "nameRu": "Угловая гостиная 270°",
+        "nameEn": "270° Corner Living Room",
+        "materialsRu": "Два дивана букле, травертин, дуб «ёлочка»",
+        "materialsEn": "Twin boucle sofas, travertine, oak herringbone",
+        "area": 44.6,
+        "pos": [
+          3.95,
+          1.62,
+          1.75
+        ],
+        "target": [
+          8.6,
+          1.25,
+          3.2
+        ],
+        "mapPos": [
+          0.6975,
+          0.6535
+        ],
+        "mapTarget": [
+          0.93,
+          0.7807
+        ]
+      },
+      {
+        "id": "corner",
+        "nameRu": "Панорамный угол · Москва-Сити",
+        "nameEn": "Panoramic Corner · Moscow-City",
+        "materialsRu": "Моллированное панорамное стекло, 65 этаж",
+        "materialsEn": "Curved floor-to-ceiling glass, 65th-floor skyline",
+        "area": 44.6,
+        "pos": [
+          6.95,
+          1.65,
+          2.75
+        ],
+        "target": [
+          12.0,
+          1.55,
+          4.6
+        ],
+        "mapPos": [
+          0.8475,
+          0.7412
+        ],
+        "mapTarget": [
+          1.1,
+          0.9035
+        ]
+      },
+      {
+        "id": "dining",
+        "nameRu": "Столовая и кухня шефа",
+        "nameEn": "Dining & Chef Kitchen",
+        "materialsRu": "Мрамор Calacatta, американский орех, латунь",
+        "materialsEn": "Calacatta marble, American walnut, brushed brass",
+        "area": 22.8,
+        "pos": [
+          3.85,
+          1.6,
+          3.25
+        ],
+        "target": [
+          0.45,
+          1.18,
+          3.25
+        ],
+        "mapPos": [
+          0.6925,
+          0.7851
+        ],
+        "mapTarget": [
+          0.5225,
+          0.7851
+        ]
+      },
+      {
+        "id": "foyer",
+        "nameRu": "Парадный холл и галерея",
+        "nameEn": "Grand Foyer & Gallery",
+        "materialsRu": "Крупноформатный мрамор, арт-экспозиция",
+        "materialsEn": "Large-format marble, curated art gallery",
+        "area": 22.4,
+        "pos": [
+          -1.45,
+          1.6,
+          -2.75
+        ],
+        "target": [
+          1.2,
+          1.35,
+          1.1
+        ],
+        "mapPos": [
+          0.4275,
+          0.2588
+        ],
+        "mapTarget": [
+          0.56,
+          0.5965
+        ]
+      },
+      {
+        "id": "study",
+        "nameRu": "Кабинет и библиотека",
+        "nameEn": "Executive Study & Library",
+        "materialsRu": "Шпон ореха, кресла букле, панорамный вид",
+        "materialsEn": "Walnut desk, boucle lounge chairs, park horizon",
+        "area": 16.5,
+        "pos": [
+          -1.55,
+          1.58,
+          1.25
+        ],
+        "target": [
+          -1.55,
+          1.18,
+          5.2
+        ],
+        "mapPos": [
+          0.4225,
+          0.6096
+        ],
+        "mapTarget": [
+          0.4225,
+          0.9561
+        ]
+      },
+      {
+        "id": "master",
+        "nameRu": "Мастер-спальня с гардеробной",
+        "nameEn": "Master Suite & Dressing",
+        "materialsRu": "Реечный орех, натуральный лён, вид на Сити",
+        "materialsEn": "Fluted walnut, natural linen, Moscow-City view",
+        "area": 28.4,
+        "pos": [
+          4.25,
+          1.58,
+          -1.95
+        ],
+        "target": [
+          9.2,
+          1.25,
+          -1.8
+        ],
+        "mapPos": [
+          0.7125,
+          0.3289
+        ],
+        "mapTarget": [
+          0.96,
+          0.3421
+        ]
+      },
+      {
+        "id": "bath",
+        "nameRu": "Мастер-ванная с панорамным окном",
+        "nameEn": "Windowed Master Spa Bath",
+        "materialsRu": "Отдельностоящая ванна у окна, Calacatta, латунь",
+        "materialsEn": "Window-side soaking tub, Calacatta, brushed brass",
+        "area": 15.2,
+        "pos": [
+          5.25,
+          1.56,
+          -4.65
+        ],
+        "target": [
+          9.1,
+          1.08,
+          -4.6
+        ],
+        "mapPos": [
+          0.7625,
+          0.0921
+        ],
+        "mapTarget": [
+          0.955,
+          0.0965
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1535 @@
+{
+  "total": 25,
+  "items": [
+    {
+      "id": "park_23_21-07",
+      "lot": "21.07",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 23,
+      "rooms": 1,
+      "roomsOriginal": 1,
+      "area": 50.7,
+      "ceiling": 3.15,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 59 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽59M",
+      "orientationRu": "Юг · Парк «Красная Пресня» и набережная",
+      "orientationEn": "South · Krasnaya Presnya Park & Embankment",
+      "compassDeg": 175,
+      "planSvg": "plans/park_23_21-07.svg",
+      "viewImage": "images/view-23-sunset-card.webp",
+      "panoramaKey": "view-23",
+      "floorplatePos": {
+        "x": 62,
+        "y": 78,
+        "w": 24,
+        "h": 18
+      },
+      "has3dTour": true,
+      "modelId": "apt-23",
+      "modelFile": "models/apt-23.glb",
+      "explication": [
+        {
+          "ru": "Кухня-столовая",
+          "en": "Kitchen & Dining",
+          "area": 15.8
+        },
+        {
+          "ru": "Гостиная-лаунж",
+          "en": "Living Lounge",
+          "area": 9.4
+        },
+        {
+          "ru": "Спальня",
+          "en": "Master Bedroom",
+          "area": 11.9
+        },
+        {
+          "ru": "Прихожая и гардероб",
+          "en": "Foyer & Wardrobe",
+          "area": 6.8
+        },
+        {
+          "ru": "Ванная комната",
+          "en": "Main Bathroom",
+          "area": 4.4
+        },
+        {
+          "ru": "Гостевой санузел",
+          "en": "Guest Powder Room",
+          "area": 2.4
+        }
+      ]
+    },
+    {
+      "id": "city_30_29-03",
+      "lot": "29.03",
+      "tower": "City",
+      "towerRu": "Корпус City",
+      "towerEn": "City Tower",
+      "floor": 30,
+      "rooms": 2,
+      "roomsOriginal": 2,
+      "area": 66.9,
+      "ceiling": 3.15,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 76 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽76M",
+      "orientationRu": "Запад / Север · Небоскрёбы Москва-Сити и Сити-парк",
+      "orientationEn": "West / North · Moscow-City Skyline & Park",
+      "compassDeg": 265,
+      "planSvg": "plans/city_30_29-03.svg",
+      "viewImage": "images/view-23-sunset-card.webp",
+      "panoramaKey": "view-23",
+      "floorplatePos": {
+        "x": 48,
+        "y": 10,
+        "w": 20,
+        "h": 22
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Гостиная-кухня",
+          "en": "Living & Kitchen",
+          "area": 26.8
+        },
+        {
+          "ru": "Мастер-спальня",
+          "en": "Master Bedroom",
+          "area": 16.1
+        },
+        {
+          "ru": "Вторая спальня / кабинет",
+          "en": "Second Room / Study",
+          "area": 10.7
+        },
+        {
+          "ru": "Прихожая и гардероб",
+          "en": "Foyer & Closet",
+          "area": 6.7
+        },
+        {
+          "ru": "Санузлы",
+          "en": "Bathrooms",
+          "area": 6.6
+        }
+      ]
+    },
+    {
+      "id": "river_35_32-01",
+      "lot": "32.01",
+      "tower": "River",
+      "towerRu": "Корпус River",
+      "towerEn": "River Tower",
+      "floor": 35,
+      "rooms": 3,
+      "roomsOriginal": 3,
+      "area": 105.8,
+      "ceiling": 3.3,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 124 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽124M",
+      "orientationRu": "Юго-восток · Москва-река, Кудринская высотка и центр",
+      "orientationEn": "Southeast · Moskva River, Kudrinskaya Spire & City Center",
+      "compassDeg": 135,
+      "planSvg": "plans/river_35_32-01.svg",
+      "viewImage": "images/view-35-sunset-card.webp",
+      "panoramaKey": "view-35",
+      "floorplatePos": {
+        "x": 14,
+        "y": 8,
+        "w": 36,
+        "h": 26
+      },
+      "has3dTour": true,
+      "modelId": "apt-35",
+      "modelFile": "models/apt-35.glb",
+      "explication": [
+        {
+          "ru": "Панорамная гостиная-кухня",
+          "en": "Panoramic Living & Kitchen",
+          "area": 39.2
+        },
+        {
+          "ru": "Мастер-спальня",
+          "en": "Master Suite",
+          "area": 19.6
+        },
+        {
+          "ru": "Вторая спальня / кабинет",
+          "en": "Second Bedroom / Study",
+          "area": 17.8
+        },
+        {
+          "ru": "Прихожая и гардеробная",
+          "en": "Foyer & Walk-in Closet",
+          "area": 12.4
+        },
+        {
+          "ru": "Мастер-ванная",
+          "en": "Master Bathroom",
+          "area": 6.6
+        },
+        {
+          "ru": "Ванная второй спальни",
+          "en": "En-suite Bathroom",
+          "area": 5.4
+        },
+        {
+          "ru": "Гостевой санузел",
+          "en": "Guest Bathroom",
+          "area": 4.8
+        }
+      ]
+    },
+    {
+      "id": "city_36_35-01",
+      "lot": "35.01",
+      "tower": "City",
+      "towerRu": "Корпус City",
+      "towerEn": "City Tower",
+      "floor": 36,
+      "rooms": 4,
+      "roomsOriginal": 4,
+      "area": 129.7,
+      "ceiling": 3.3,
+      "status": "reserved",
+      "priceGuideRu": "По запросу · ориентир от 153 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽153M",
+      "orientationRu": "Запад / Север · Небоскрёбы Москва-Сити и Сити-парк",
+      "orientationEn": "West / North · Moscow-City Skyline & Park",
+      "compassDeg": 265,
+      "planSvg": "plans/city_36_35-01.svg",
+      "viewImage": "images/view-35-sunset-card.webp",
+      "panoramaKey": "view-35",
+      "floorplatePos": {
+        "x": 24,
+        "y": 10,
+        "w": 20,
+        "h": 22
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 44.1
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 20.8
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 16.9
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 15.6
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 16.9
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 15.4
+        }
+      ]
+    },
+    {
+      "id": "park_37_35-05",
+      "lot": "35.05",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 37,
+      "rooms": 3,
+      "roomsOriginal": 3,
+      "area": 109.3,
+      "ceiling": 3.3,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 137 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽137M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_37_35-05.svg",
+      "viewImage": "images/view-35-sunset-card.webp",
+      "panoramaKey": "view-35",
+      "floorplatePos": {
+        "x": 46,
+        "y": 10,
+        "w": 20,
+        "h": 22
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная-кухня",
+          "en": "Panoramic Living & Kitchen",
+          "area": 39.3
+        },
+        {
+          "ru": "Мастер-спальня",
+          "en": "Master Suite",
+          "area": 20.8
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 17.5
+        },
+        {
+          "ru": "Холл и гардеробные",
+          "en": "Hall & Wardrobes",
+          "area": 15.3
+        },
+        {
+          "ru": "Две ванные и гостевой с/у",
+          "en": "Bathrooms & Powder Room",
+          "area": 16.4
+        }
+      ]
+    },
+    {
+      "id": "river_38_35-01",
+      "lot": "35.01",
+      "tower": "River",
+      "towerRu": "Корпус River",
+      "towerEn": "River Tower",
+      "floor": 38,
+      "rooms": 3,
+      "roomsOriginal": 3,
+      "area": 105.9,
+      "ceiling": 3.3,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 126 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽126M",
+      "orientationRu": "Юго-восток · Изгиб Москвы-реки и центр",
+      "orientationEn": "Southeast · Moskva River Bend & City Center",
+      "compassDeg": 140,
+      "planSvg": "plans/river_38_35-01.svg",
+      "viewImage": "images/view-35-sunset-card.webp",
+      "panoramaKey": "view-35",
+      "floorplatePos": {
+        "x": 47,
+        "y": 64,
+        "w": 20,
+        "h": 22
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная-кухня",
+          "en": "Panoramic Living & Kitchen",
+          "area": 38.1
+        },
+        {
+          "ru": "Мастер-спальня",
+          "en": "Master Suite",
+          "area": 20.1
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 16.9
+        },
+        {
+          "ru": "Холл и гардеробные",
+          "en": "Hall & Wardrobes",
+          "area": 14.8
+        },
+        {
+          "ru": "Две ванные и гостевой с/у",
+          "en": "Bathrooms & Powder Room",
+          "area": 16.0
+        }
+      ]
+    },
+    {
+      "id": "river_40_37-01",
+      "lot": "37.01",
+      "tower": "River",
+      "towerRu": "Корпус River",
+      "towerEn": "River Tower",
+      "floor": 40,
+      "rooms": 3,
+      "roomsOriginal": 3,
+      "area": 105.8,
+      "ceiling": 3.3,
+      "status": "reserved",
+      "priceGuideRu": "По запросу · ориентир от 127 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽127M",
+      "orientationRu": "Юго-восток · Изгиб Москвы-реки и центр",
+      "orientationEn": "Southeast · Moskva River Bend & City Center",
+      "compassDeg": 140,
+      "planSvg": "plans/river_40_37-01.svg",
+      "viewImage": "images/view-35-sunset-card.webp",
+      "panoramaKey": "view-35",
+      "floorplatePos": {
+        "x": 27,
+        "y": 64,
+        "w": 20,
+        "h": 22
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная-кухня",
+          "en": "Panoramic Living & Kitchen",
+          "area": 38.1
+        },
+        {
+          "ru": "Мастер-спальня",
+          "en": "Master Suite",
+          "area": 20.1
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 16.9
+        },
+        {
+          "ru": "Холл и гардеробные",
+          "en": "Hall & Wardrobes",
+          "area": 14.8
+        },
+        {
+          "ru": "Две ванные и гостевой с/у",
+          "en": "Bathrooms & Powder Room",
+          "area": 15.9
+        }
+      ]
+    },
+    {
+      "id": "park_40_38-03",
+      "lot": "38.03",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 40,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 207.1,
+      "ceiling": 3.3,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 264 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽264M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_40_38-03.svg",
+      "viewImage": "images/view-35-sunset-card.webp",
+      "panoramaKey": "view-35",
+      "floorplatePos": {
+        "x": 22,
+        "y": 10,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 70.4
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 33.1
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 26.9
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 24.9
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 26.9
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 24.9
+        }
+      ]
+    },
+    {
+      "id": "river_41_38-01",
+      "lot": "38.01",
+      "tower": "River",
+      "towerRu": "Корпус River",
+      "towerEn": "River Tower",
+      "floor": 41,
+      "rooms": 3,
+      "roomsOriginal": 3,
+      "area": 105.8,
+      "ceiling": 3.3,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 128 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽128M",
+      "orientationRu": "Юго-восток · Изгиб Москвы-реки и центр",
+      "orientationEn": "Southeast · Moskva River Bend & City Center",
+      "compassDeg": 140,
+      "planSvg": "plans/river_41_38-01.svg",
+      "viewImage": "images/view-35-sunset-card.webp",
+      "panoramaKey": "view-35",
+      "floorplatePos": {
+        "x": 66,
+        "y": 10,
+        "w": 20,
+        "h": 22
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная-кухня",
+          "en": "Panoramic Living & Kitchen",
+          "area": 38.1
+        },
+        {
+          "ru": "Мастер-спальня",
+          "en": "Master Suite",
+          "area": 20.1
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 16.9
+        },
+        {
+          "ru": "Холл и гардеробные",
+          "en": "Hall & Wardrobes",
+          "area": 14.8
+        },
+        {
+          "ru": "Две ванные и гостевой с/у",
+          "en": "Bathrooms & Powder Room",
+          "area": 15.9
+        }
+      ]
+    },
+    {
+      "id": "city_52_51-06",
+      "lot": "51.06",
+      "tower": "City",
+      "towerRu": "Корпус City",
+      "towerEn": "City Tower",
+      "floor": 52,
+      "rooms": 2,
+      "roomsOriginal": 2,
+      "area": 83.3,
+      "ceiling": 3.3,
+      "status": "reserved",
+      "priceGuideRu": "По запросу · ориентир от 107 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽107M",
+      "orientationRu": "Запад / Север · Небоскрёбы Москва-Сити и Сити-парк",
+      "orientationEn": "West / North · Moscow-City Skyline & Park",
+      "compassDeg": 265,
+      "planSvg": "plans/city_52_51-06.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 67,
+        "y": 64,
+        "w": 20,
+        "h": 22
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Гостиная-кухня",
+          "en": "Living & Kitchen",
+          "area": 33.3
+        },
+        {
+          "ru": "Мастер-спальня",
+          "en": "Master Bedroom",
+          "area": 20.0
+        },
+        {
+          "ru": "Вторая спальня / кабинет",
+          "en": "Second Room / Study",
+          "area": 13.3
+        },
+        {
+          "ru": "Прихожая и гардероб",
+          "en": "Foyer & Closet",
+          "area": 8.3
+        },
+        {
+          "ru": "Санузлы",
+          "en": "Bathrooms",
+          "area": 8.4
+        }
+      ]
+    },
+    {
+      "id": "city_57_56-02",
+      "lot": "56.02",
+      "tower": "City",
+      "towerRu": "Корпус City",
+      "towerEn": "City Tower",
+      "floor": 57,
+      "rooms": 1,
+      "roomsOriginal": 1,
+      "area": 54.1,
+      "ceiling": 3.3,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 71 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽71M",
+      "orientationRu": "Запад / Север · Небоскрёбы Москва-Сити и Сити-парк",
+      "orientationEn": "West / North · Moscow-City Skyline & Park",
+      "compassDeg": 265,
+      "planSvg": "plans/city_57_56-02.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 10,
+        "y": 10,
+        "w": 20,
+        "h": 22
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Кухня-гостиная",
+          "en": "Kitchen & Living",
+          "area": 23.8
+        },
+        {
+          "ru": "Спальня",
+          "en": "Bedroom",
+          "area": 15.1
+        },
+        {
+          "ru": "Прихожая и гардероб",
+          "en": "Foyer & Wardrobe",
+          "area": 7.6
+        },
+        {
+          "ru": "Ванная комната",
+          "en": "Bathroom",
+          "area": 7.6
+        }
+      ]
+    },
+    {
+      "id": "park_59_57-01",
+      "lot": "57.01",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 59,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 155.6,
+      "ceiling": 3.3,
+      "status": "reserved",
+      "priceGuideRu": "По запросу · ориентир от 219 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽219M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_59_57-01.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 45,
+        "y": 64,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 52.9
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 24.9
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 20.2
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 18.7
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 20.2
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 18.7
+        }
+      ]
+    },
+    {
+      "id": "park_60_58-01",
+      "lot": "58.01",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 60,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 153.6,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 217 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽217M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_60_58-01.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 64,
+        "y": 10,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 52.2
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 24.6
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 20.0
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 18.4
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 20.0
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 18.4
+        }
+      ]
+    },
+    {
+      "id": "park_61_59-01",
+      "lot": "59.01",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 61,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 153.6,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 218 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽218M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_61_59-01.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 25,
+        "y": 64,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 52.2
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 24.6
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 20.0
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 18.4
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 20.0
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 18.4
+        }
+      ]
+    },
+    {
+      "id": "park_61_59-04",
+      "lot": "59.04",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 61,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 169.0,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 240 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽240M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_61_59-04.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 61,
+        "y": 64,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 57.5
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 27.0
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 22.0
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 20.3
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 22.0
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 20.2
+        }
+      ]
+    },
+    {
+      "id": "park_62_60-01",
+      "lot": "60.01",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 62,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 153.6,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 219 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽219M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_62_60-01.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 44,
+        "y": 10,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 52.2
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 24.6
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 20.0
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 18.4
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 20.0
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 18.4
+        }
+      ]
+    },
+    {
+      "id": "park_63_61-01",
+      "lot": "61.01",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 63,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 153.6,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 220 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽220M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_63_61-01.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 63,
+        "y": 64,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 52.2
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 24.6
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 20.0
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 18.4
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 20.0
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 18.4
+        }
+      ]
+    },
+    {
+      "id": "park_63_61-02",
+      "lot": "61.02",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 63,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 162.3,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 232 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽232M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_63_61-02.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 65,
+        "y": 64,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 55.2
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 26.0
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 21.1
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 19.5
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 21.1
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 19.4
+        }
+      ]
+    },
+    {
+      "id": "park_63_61-04",
+      "lot": "61.04",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 63,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 169.0,
+      "ceiling": 3.65,
+      "status": "reserved",
+      "priceGuideRu": "По запросу · ориентир от 242 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽242M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_63_61-04.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 42,
+        "y": 10,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 57.5
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 27.0
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 22.0
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 20.3
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 22.0
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 20.2
+        }
+      ]
+    },
+    {
+      "id": "park_64_62-01",
+      "lot": "62.01",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 64,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 153.6,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 221 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽221M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_64_62-01.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 43,
+        "y": 64,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 52.2
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 24.6
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 20.0
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 18.4
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 20.0
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 18.4
+        }
+      ]
+    },
+    {
+      "id": "park_64_62-02",
+      "lot": "62.02",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 64,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 162.3,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 234 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽234M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_64_62-02.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 26,
+        "y": 10,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 55.2
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 26.0
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 21.1
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 19.5
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 21.1
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 19.4
+        }
+      ]
+    },
+    {
+      "id": "park_64_62-03",
+      "lot": "62.03",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 64,
+      "rooms": 4,
+      "roomsOriginal": 5,
+      "area": 195.1,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 281 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽281M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_64_62-03.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 62,
+        "y": 10,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 66.3
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 31.2
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 25.4
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 23.4
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 25.4
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 23.4
+        }
+      ]
+    },
+    {
+      "id": "park_65_63-02",
+      "lot": "63.02",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 65,
+      "rooms": 4,
+      "roomsOriginal": 4,
+      "area": 162.3,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 235 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽235M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_65_63-02.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 23,
+        "y": 64,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 55.2
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 26.0
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 21.1
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 19.5
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 21.1
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 19.4
+        }
+      ]
+    },
+    {
+      "id": "park_65_63-04",
+      "lot": "63.04",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 65,
+      "rooms": 4,
+      "roomsOriginal": 4,
+      "area": 169.0,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 244 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽244M",
+      "orientationRu": "Юг / Запад · Парк «Красная Пресня» и Москва-Сити",
+      "orientationEn": "South / West · Krasnaya Presnya Park & Moscow-City",
+      "compassDeg": 210,
+      "planSvg": "plans/park_65_63-04.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 41,
+        "y": 64,
+        "w": 28,
+        "h": 26
+      },
+      "has3dTour": false,
+      "modelId": null,
+      "modelFile": null,
+      "explication": [
+        {
+          "ru": "Панорамная гостиная и столовая",
+          "en": "Panoramic Living & Dining",
+          "area": 57.5
+        },
+        {
+          "ru": "Мастер-спальня с гардеробной",
+          "en": "Master Suite & Dressing",
+          "area": 27.0
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Bedroom 2",
+          "area": 22.0
+        },
+        {
+          "ru": "Спальня 3 / кабинет",
+          "en": "Bedroom 3 / Study",
+          "area": 20.3
+        },
+        {
+          "ru": "Холл и подсобные зоны",
+          "en": "Gallery & Utility",
+          "area": 22.0
+        },
+        {
+          "ru": "Ванные комнаты (3)",
+          "en": "Bathrooms (3)",
+          "area": 20.2
+        }
+      ]
+    },
+    {
+      "id": "park_65_63-03",
+      "lot": "63.03",
+      "tower": "Park",
+      "towerRu": "Корпус Park",
+      "towerEn": "Park Tower",
+      "floor": 65,
+      "rooms": 4,
+      "roomsOriginal": 4,
+      "area": 195.1,
+      "ceiling": 3.65,
+      "status": "available",
+      "priceGuideRu": "По запросу · ориентир от 282 млн ₽",
+      "priceGuideEn": "Upon request · guide from ₽282M",
+      "orientationRu": "270° · Москва-Сити, парк «Красная Пресня» и Москва-река",
+      "orientationEn": "270° · Moscow-City, Krasnaya Presnya Park & Moskva River",
+      "compassDeg": 215,
+      "planSvg": "plans/park_65_63-03.svg",
+      "viewImage": "images/view-65-sunset-card.webp",
+      "panoramaKey": "view-65",
+      "floorplatePos": {
+        "x": 50,
+        "y": 50,
+        "w": 46,
+        "h": 44
+      },
+      "has3dTour": true,
+      "modelId": "apt-65",
+      "modelFile": "models/apt-65.glb",
+      "explication": [
+        {
+          "ru": "Угловая гостиная 270°",
+          "en": "270° Corner Living Room",
+          "area": 44.6
+        },
+        {
+          "ru": "Столовая и кухня",
+          "en": "Dining & Chef Kitchen",
+          "area": 22.8
+        },
+        {
+          "ru": "Мастер-спальня",
+          "en": "Master Bedroom",
+          "area": 28.4
+        },
+        {
+          "ru": "Мастер-ванная с окном",
+          "en": "Windowed Master Spa Bath",
+          "area": 15.2
+        },
+        {
+          "ru": "Гардеробная галерея",
+          "en": "Walk-in Dressing Gallery",
+          "area": 13.6
+        },
+        {
+          "ru": "Кабинет / библиотека",
+          "en": "Executive Study",
+          "area": 16.5
+        },
+        {
+          "ru": "Спальня 2",
+          "en": "Guest Bedroom 2",
+          "area": 16.2
+        },
+        {
+          "ru": "Спальня 3",
+          "en": "Guest Bedroom 3",
+          "area": 15.4
+        },
+        {
+          "ru": "Холл, гостевой с/у и ванная",
+          "en": "Gallery, Bath & Powder Room",
+          "area": 22.4
+        }
+      ]
+    }
+  ]
+}
