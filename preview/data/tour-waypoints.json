@@ -1,0 +1,2079 @@
+{
+  "apt-23": {
+    "id": "apt-23",
+    "lot": "21.07",
+    "floor": 23,
+    "bounds": [
+      -4.8,
+      4.8,
+      -2.6,
+      5.1
+    ],
+    "ceilingHeight": 2.95,
+    "hasCeilingMesh": true,
+    "panoramaRotationY": 0,
+    "dollhousePos": [
+      8.4,
+      9,
+      9.6
+    ],
+    "dollhouseTarget": [
+      0,
+      0.5,
+      -0.4
+    ],
+    "aspect": 1.247,
+    "walls2d": [
+      [
+        [
+          0.0104,
+          0.9805
+        ],
+        [
+          0.0104,
+          0.3442
+        ]
+      ],
+      [
+        [
+          0.0104,
+          0.3442
+        ],
+        [
+          0.7812,
+          0.3442
+        ]
+      ],
+      [
+        [
+          0.7812,
+          0.3442
+        ],
+        [
+          0.7812,
+          0.0195
+        ]
+      ],
+      [
+        [
+          0.7812,
+          0.0195
+        ],
+        [
+          0.9896,
+          0.0195
+        ]
+      ],
+      [
+        [
+          0.9896,
+          0.0195
+        ],
+        [
+          0.9896,
+          0.9805
+        ]
+      ],
+      [
+        [
+          0.0104,
+          0.5429
+        ],
+        [
+          0.6615,
+          0.5429
+        ]
+      ],
+      [
+        [
+          0.6615,
+          0.9805
+        ],
+        [
+          0.6615,
+          0.3442
+        ]
+      ],
+      [
+        [
+          0.3417,
+          0.9805
+        ],
+        [
+          0.3417,
+          0.6597
+        ]
+      ],
+      [
+        [
+          0.3417,
+          0.6597
+        ],
+        [
+          0.6615,
+          0.6597
+        ]
+      ],
+      [
+        [
+          0.4844,
+          0.5429
+        ],
+        [
+          0.4844,
+          0.3442
+        ]
+      ]
+    ],
+    "glass2d": [
+      [
+        [
+          0.0104,
+          0.9805
+        ],
+        [
+          0.9896,
+          0.9805
+        ]
+      ]
+    ],
+    "stops": [
+      {
+        "id": "dining",
+        "nameRu": "Кухня и столовая",
+        "nameEn": "Kitchen & Dining",
+        "materialsRu": "Светлый дуб, мрамор Calacatta, дуб «ёлочка»",
+        "materialsEn": "Natural light oak, Calacatta marble, oak herringbone",
+        "detailRu": "Светлая кухня из европейского дуба с утопленной мойкой и овальный мраморный стол у окна.",
+        "detailEn": "Light European oak kitchen with recessed sink and oval Calacatta dining table beside the glazing.",
+        "area": 15.8,
+        "pos": [
+          2.56,
+          1.58,
+          -1.52
+        ],
+        "target": [
+          3.42,
+          1.18,
+          1.25
+        ],
+        "mapPos": [
+          0.7667,
+          0.4649
+        ],
+        "mapTarget": [
+          0.8562,
+          0.8247
+        ]
+      },
+      {
+        "id": "window",
+        "nameRu": "Панорамное окно на парк",
+        "nameEn": "Panoramic Park Window",
+        "materialsRu": "Тройной стеклопакет, открытый вид на парк и реку с 23 этажа",
+        "materialsEn": "Triple-glazed curtain wall, clear 23rd-floor park and river panorama",
+        "detailRu": "Открытый вид на кроны парка «Красная Пресня» и набережную через витраж в пол.",
+        "detailEn": "Unobstructed view across Krasnaya Presnya Park canopy and the river from full-height glazing.",
+        "area": 15.8,
+        "pos": [
+          2.66,
+          1.56,
+          1.74
+        ],
+        "target": [
+          2.34,
+          1.48,
+          6.5
+        ],
+        "mapPos": [
+          0.7771,
+          0.8883
+        ],
+        "mapTarget": [
+          0.7438,
+          1.5065
+        ]
+      },
+      {
+        "id": "lounge",
+        "nameRu": "Гостиная-лаунж",
+        "nameEn": "Media Lounge",
+        "materialsRu": "Петлевое букле, травертин, светлый дуб, OLED-панель",
+        "materialsEn": "Loop-pile boucle, travertine, light oak, wall-mounted OLED",
+        "detailRu": "Камерный салон с мягким диваном букле, столиком из травертина и выходом к окну.",
+        "detailEn": "Intimate salon with tailored boucle sofa, travertine coffee table, and park daylight.",
+        "area": 9.4,
+        "pos": [
+          0.76,
+          1.56,
+          0.34
+        ],
+        "target": [
+          -0.46,
+          1.24,
+          1.36
+        ],
+        "mapPos": [
+          0.526,
+          0.8052
+        ],
+        "mapTarget": [
+          0.4521,
+          0.839
+        ]
+      },
+      {
+        "id": "foyer",
+        "nameRu": "Прихожая и гардероб",
+        "nameEn": "Foyer & Wardrobe",
+        "materialsRu": "Мраморный пол, встроенный дуб, консоль и живопись",
+        "materialsEn": "Marble flooring, built-in oak wardrobe, entry console & art",
+        "detailRu": "Входная галерея с консолью из травертина, авторской графикой и системой хранения.",
+        "detailEn": "Marble entry foyer with travertine console, framed artwork, and built-in storage.",
+        "area": 6.8,
+        "pos": [
+          4.22,
+          1.56,
+          -2.98
+        ],
+        "target": [
+          3.04,
+          1.34,
+          -3.82
+        ],
+        "mapPos": [
+          0.9396,
+          0.2753
+        ],
+        "mapTarget": [
+          0.8167,
+          0.1662
+        ]
+      },
+      {
+        "id": "bedroom",
+        "nameRu": "Мастер-спальня",
+        "nameEn": "Master Bedroom",
+        "materialsRu": "Реечный светлый дуб, натуральный лён, тёплый свет",
+        "materialsEn": "Fluted light oak, natural linen, warm alabaster lamps",
+        "detailRu": "Уютная спальня с многослойным льняным текстилем, гардеробной и видом на парк.",
+        "detailEn": "Serene bedroom with layered natural linen, fluted oak headboard, and walk-in closet.",
+        "area": 11.9,
+        "pos": [
+          -2.12,
+          1.56,
+          1.35
+        ],
+        "target": [
+          -4.05,
+          1.08,
+          0.85
+        ],
+        "mapPos": [
+          0.2031,
+          0.7857
+        ],
+        "mapTarget": [
+          0.0781,
+          0.7727
+        ]
+      },
+      {
+        "id": "bath",
+        "nameRu": "Ванная комната",
+        "nameEn": "Main Bathroom",
+        "materialsRu": "Известняк 60×60, светлый дуб, полая ванна, зеркало с отражением",
+        "materialsEn": "60x60 limestone tile, light oak vanity, soaking tub, real mirror",
+        "detailRu": "Светлая ванная в тёплом известняке с тумбой из дуба, чашей-раковиной и полноценной ванной.",
+        "detailEn": "Bright limestone bathroom with light oak vanity, vessel basin, backlit mirror, and soaking tub.",
+        "area": 4.4,
+        "pos": [
+          -1.64,
+          1.48,
+          -0.86
+        ],
+        "target": [
+          -1.11,
+          1.07,
+          -2
+        ],
+        "mapPos": [
+          0.3646,
+          0.4519
+        ],
+        "mapTarget": [
+          0.3917,
+          0.4026
+        ]
+      }
+    ],
+    "transitions": {
+      "0-1": [
+        [
+          1.98,
+          1.58,
+          -0.47
+        ],
+        [
+          2.08,
+          1.57,
+          1.2
+        ],
+        [
+          2.46,
+          1.56,
+          1.52
+        ]
+      ],
+      "1-2": [
+        [
+          2.46,
+          1.56,
+          1.52
+        ],
+        [
+          2.08,
+          1.57,
+          1.2
+        ],
+        [
+          1.98,
+          1.58,
+          -0.47
+        ],
+        [
+          1.55,
+          1.57,
+          -0.47
+        ],
+        [
+          0.69,
+          1.57,
+          -0.47
+        ],
+        [
+          0.69,
+          1.56,
+          -0.02
+        ]
+      ],
+      "2-3": [
+        [
+          0.69,
+          1.56,
+          -0.02
+        ],
+        [
+          0.69,
+          1.57,
+          -0.47
+        ],
+        [
+          1.55,
+          1.57,
+          -0.47
+        ],
+        [
+          1.98,
+          1.58,
+          -0.47
+        ],
+        [
+          2.56,
+          1.58,
+          -1.52
+        ],
+        [
+          3.24,
+          1.58,
+          -1.47
+        ],
+        [
+          3.45,
+          1.58,
+          -2.4
+        ]
+      ],
+      "3-4": [
+        [
+          3.45,
+          1.58,
+          -2.4
+        ],
+        [
+          3.24,
+          1.58,
+          -1.47
+        ],
+        [
+          2.56,
+          1.58,
+          -1.52
+        ],
+        [
+          1.98,
+          1.58,
+          -0.47
+        ],
+        [
+          1.55,
+          1.57,
+          -0.47
+        ],
+        [
+          -1.64,
+          1.57,
+          -0.47
+        ],
+        [
+          -2.42,
+          1.57,
+          -0.47
+        ],
+        [
+          -2.42,
+          1.56,
+          0.55
+        ]
+      ],
+      "4-5": [
+        [
+          -2.42,
+          1.56,
+          0.55
+        ],
+        [
+          -2.42,
+          1.57,
+          -0.47
+        ],
+        [
+          -1.64,
+          1.57,
+          -0.47
+        ],
+        [
+          -1.64,
+          1.56,
+          -0.92
+        ]
+      ]
+    },
+    "navGraph": {
+      "nodes": {
+        "stop_0": [
+          2.56,
+          1.58,
+          -1.52
+        ],
+        "stop_1": [
+          2.66,
+          1.56,
+          1.74
+        ],
+        "stop_2": [
+          0.76,
+          1.56,
+          0.34
+        ],
+        "stop_3": [
+          4.22,
+          1.56,
+          -2.98
+        ],
+        "stop_4": [
+          -2.12,
+          1.56,
+          1.35
+        ],
+        "stop_5": [
+          -1.64,
+          1.48,
+          -0.86
+        ],
+        "foyer_neck": [
+          3.45,
+          1.58,
+          -2.4
+        ],
+        "dining_w_mid": [
+          1.98,
+          1.58,
+          -0.47
+        ],
+        "dining_sw": [
+          2.08,
+          1.57,
+          1.2
+        ],
+        "dining_s_turn": [
+          2.46,
+          1.56,
+          1.52
+        ],
+        "corr_e_mid": [
+          1.55,
+          1.57,
+          -0.47
+        ],
+        "corr_e_post": [
+          1.08,
+          1.57,
+          -0.47
+        ],
+        "lounge_d_pre": [
+          0.69,
+          1.57,
+          -0.47
+        ],
+        "lounge_d_mid": [
+          0.69,
+          1.56,
+          -0.02
+        ],
+        "corr_mid": [
+          -0.5,
+          1.57,
+          -0.47
+        ],
+        "bath_d_pre": [
+          -1.64,
+          1.57,
+          -0.47
+        ],
+        "bath_d_mid": [
+          -1.64,
+          1.56,
+          -0.92
+        ],
+        "bed_entry": [
+          -2.42,
+          1.57,
+          -0.47
+        ],
+        "bed_mid": [
+          -2.42,
+          1.56,
+          0.55
+        ],
+        "foyer_aisle": [
+          3.24,
+          1.58,
+          -1.47
+        ]
+      },
+      "edges": [
+        [
+          "stop_3",
+          "foyer_neck"
+        ],
+        [
+          "foyer_neck",
+          "foyer_aisle"
+        ],
+        [
+          "foyer_aisle",
+          "stop_0"
+        ],
+        [
+          "stop_0",
+          "dining_w_mid"
+        ],
+        [
+          "dining_w_mid",
+          "dining_sw"
+        ],
+        [
+          "dining_sw",
+          "dining_s_turn"
+        ],
+        [
+          "dining_s_turn",
+          "stop_1"
+        ],
+        [
+          "dining_w_mid",
+          "corr_e_mid"
+        ],
+        [
+          "corr_e_mid",
+          "corr_e_post"
+        ],
+        [
+          "corr_e_post",
+          "lounge_d_pre"
+        ],
+        [
+          "lounge_d_pre",
+          "lounge_d_mid"
+        ],
+        [
+          "lounge_d_mid",
+          "stop_2"
+        ],
+        [
+          "lounge_d_pre",
+          "corr_mid"
+        ],
+        [
+          "corr_mid",
+          "bath_d_pre"
+        ],
+        [
+          "bath_d_pre",
+          "bath_d_mid"
+        ],
+        [
+          "bath_d_mid",
+          "stop_5"
+        ],
+        [
+          "bath_d_pre",
+          "bed_entry"
+        ],
+        [
+          "bed_entry",
+          "bed_mid"
+        ],
+        [
+          "bed_mid",
+          "stop_4"
+        ]
+      ]
+    },
+    "mirrors": [
+      {
+        "id": "apt23_main_bath_mirror",
+        "pos": [
+          -1.52,
+          1.6,
+          -2.242
+        ],
+        "size": [
+          0.742,
+          0.966
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "tint": "#DFDAD2"
+      }
+    ]
+  },
+  "apt-35": {
+    "id": "apt-35",
+    "lot": "32.01",
+    "floor": 35,
+    "bounds": [
+      -7.2,
+      7.2,
+      -5.2,
+      4.4
+    ],
+    "ceilingHeight": 3.05,
+    "hasCeilingMesh": true,
+    "panoramaRotationY": 3.1416,
+    "dollhousePos": [
+      10.5,
+      12.6,
+      -13.8
+    ],
+    "dollhouseTarget": [
+      0,
+      0.5,
+      -0.2
+    ],
+    "aspect": 1.5,
+    "walls2d": [
+      [
+        [
+          0.0139,
+          0.5208
+        ],
+        [
+          0.0139,
+          0.0208
+        ]
+      ],
+      [
+        [
+          0.0139,
+          0.5208
+        ],
+        [
+          0.1389,
+          0.5208
+        ]
+      ],
+      [
+        [
+          0.1389,
+          0.5208
+        ],
+        [
+          0.1389,
+          0.9792
+        ]
+      ],
+      [
+        [
+          0.1389,
+          0.9792
+        ],
+        [
+          0.5208,
+          0.9792
+        ]
+      ],
+      [
+        [
+          0.5208,
+          0.9792
+        ],
+        [
+          0.5208,
+          0.7083
+        ]
+      ],
+      [
+        [
+          0.5208,
+          0.7083
+        ],
+        [
+          0.9861,
+          0.7083
+        ]
+      ],
+      [
+        [
+          0.9861,
+          0.7083
+        ],
+        [
+          0.9861,
+          0.0208
+        ]
+      ],
+      [
+        [
+          0.2708,
+          0.9792
+        ],
+        [
+          0.2708,
+          0.0208
+        ]
+      ],
+      [
+        [
+          0.7292,
+          0.6042
+        ],
+        [
+          0.7292,
+          0.0208
+        ]
+      ],
+      [
+        [
+          0.3958,
+          0.6042
+        ],
+        [
+          0.7292,
+          0.6042
+        ]
+      ],
+      [
+        [
+          0.3958,
+          0.9167
+        ],
+        [
+          0.3958,
+          0.6042
+        ]
+      ],
+      [
+        [
+          0.7292,
+          0.5208
+        ],
+        [
+          0.9861,
+          0.5208
+        ]
+      ],
+      [
+        [
+          0.1389,
+          0.7448
+        ],
+        [
+          0.2708,
+          0.7448
+        ]
+      ]
+    ],
+    "glass2d": [
+      [
+        [
+          0.0139,
+          0.0208
+        ],
+        [
+          0.9861,
+          0.0208
+        ]
+      ]
+    ],
+    "stops": [
+      {
+        "id": "living",
+        "nameRu": "Панорамная гостиная",
+        "nameEn": "Panoramic Living Room",
+        "materialsRu": "Дуб «ёлочка», каменное букле, травертин, шпон ореха",
+        "materialsEn": "Oak herringbone, stone boucle, travertine, smoked walnut",
+        "detailRu": "Светлая гостиная в правой части центрального зала с диваном букле, травертином и панорамой реки.",
+        "detailEn": "Sunlit living salon in the right pavilion with stone-boucle sofa, travertine table, and river horizon.",
+        "area": 39.2,
+        "pos": [
+          1.62,
+          1.58,
+          -0.08
+        ],
+        "target": [
+          1.58,
+          1.24,
+          -3.85
+        ],
+        "mapPos": [
+          0.6125,
+          0.2969
+        ],
+        "mapTarget": [
+          0.6097,
+          0.0573
+        ]
+      },
+      {
+        "id": "window",
+        "nameRu": "Вид на Москву-реку",
+        "nameEn": "Moskva River Panorama",
+        "materialsRu": "14-метровая линия остекления, 35 этаж",
+        "materialsEn": "14m floor-to-ceiling glazing, 35th-floor view",
+        "detailRu": "Чистый открытый обзор на изгиб Москвы-реки, мост Багратион и небоскрёбы Москва-Сити.",
+        "detailEn": "Unobstructed 35th-floor vista over the Moskva River bend, Bagration Bridge, and Moscow-City.",
+        "area": 39.2,
+        "pos": [
+          -0.12,
+          1.58,
+          -2.85
+        ],
+        "target": [
+          -0.15,
+          0.5,
+          -7.6
+        ],
+        "mapPos": [
+          0.4917,
+          0.1615
+        ],
+        "mapTarget": [
+          0.4896,
+          -0.3333
+        ]
+      },
+      {
+        "id": "dining",
+        "nameRu": "Столовая и кухня",
+        "nameEn": "Dining & Chef Kitchen",
+        "materialsRu": "Мрамор Calacatta, копчёный орех, латунь, утопленная мойка",
+        "materialsEn": "Calacatta marble, smoked walnut, brass, recessed sink",
+        "detailRu": "Обеденная группа на шесть персон и линейная кухня из ореха в левой части зала по плану 32.01.",
+        "detailEn": "Six-seat dining table and linear smoked-walnut kitchen on the left side per lot 32.01 floorplan.",
+        "area": 39.2,
+        "pos": [
+          -0.22,
+          1.58,
+          -0.35
+        ],
+        "target": [
+          -2.48,
+          1.22,
+          -2.38
+        ],
+        "mapPos": [
+          0.4097,
+          0.276
+        ],
+        "mapTarget": [
+          0.3278,
+          0.2104
+        ]
+      },
+      {
+        "id": "foyer",
+        "nameRu": "Прихожая и гардеробная",
+        "nameEn": "Foyer & Walk-in Closet",
+        "materialsRu": "Мраморный пол, консоль травертин, гардеробная из ореха",
+        "materialsEn": "Marble flooring, travertine console, walnut walk-in closet",
+        "detailRu": "Парадная прихожая с консолью, авторской графикой и входом в приватную гардеробную.",
+        "detailEn": "Marble entry foyer with travertine console, artwork, and walk-in dressing room.",
+        "area": 12.4,
+        "pos": [
+          -2.38,
+          1.58,
+          3.95
+        ],
+        "target": [
+          -2.88,
+          1.38,
+          1.92
+        ],
+        "mapPos": [
+          0.3347,
+          0.8698
+        ],
+        "mapTarget": [
+          0.3,
+          0.6583
+        ]
+      },
+      {
+        "id": "guest",
+        "nameRu": "Вторая спальня / кабинет",
+        "nameEn": "Second Suite / Study",
+        "materialsRu": "Светлый дуб, рабочий стол из ореха, натуральный лён",
+        "materialsEn": "Light oak bed, walnut workstation, natural linen",
+        "detailRu": "Спальня и рабочий кабинет у северного витража с поворотным светом и приватным санузлом.",
+        "detailEn": "Guest suite with dedicated walnut desk by the river window and private en-suite bath.",
+        "area": 17.8,
+        "pos": [
+          4.18,
+          1.56,
+          -0.35
+        ],
+        "target": [
+          5.65,
+          1.16,
+          -2.55
+        ],
+        "mapPos": [
+          0.8542,
+          0.276
+        ],
+        "mapTarget": [
+          0.8924,
+          0.1927
+        ]
+      },
+      {
+        "id": "master",
+        "nameRu": "Мастер-спальня",
+        "nameEn": "Master Suite",
+        "materialsRu": "Реечный орех, мягкий лён, панорамный вид на центр",
+        "materialsEn": "Fluted walnut, natural linen, panoramic center view",
+        "detailRu": "Просторный мастер-блок с реечным изголовьем из ореха, мягким текстилем и видом на реку.",
+        "detailEn": "Generous master bedroom with fluted walnut wall, draped linen bedding, and river view.",
+        "area": 19.6,
+        "pos": [
+          -4.05,
+          1.56,
+          -0.38
+        ],
+        "target": [
+          -6.05,
+          1.15,
+          -2.25
+        ],
+        "mapPos": [
+          0.1458,
+          0.2656
+        ],
+        "mapTarget": [
+          0.0799,
+          0.224
+        ]
+      },
+      {
+        "id": "bath",
+        "nameRu": "Мастер-ванная",
+        "nameEn": "Master Bathroom",
+        "materialsRu": "Камень 60×120, орех, душ walk-in 12 мм, зеркало с отражением",
+        "materialsEn": "60x120 stone tile, walnut vanity, 12mm walk-in glass shower, real mirror",
+        "detailRu": "Тактильная каменная ванная с тумбой из ореха, чашей-раковиной, зеркалом и стеклянным душем.",
+        "detailEn": "Tactile stone master bath uniting walnut vanity, backlit mirror, and tempered glass rain shower.",
+        "area": 6.6,
+        "pos": [
+          -4.24,
+          1.54,
+          0.84
+        ],
+        "target": [
+          -4.18,
+          1.24,
+          2.36
+        ],
+        "mapPos": [
+          0.2049,
+          0.6333
+        ],
+        "mapTarget": [
+          0.2097,
+          0.7042
+        ]
+      }
+    ],
+    "transitions": {
+      "0-1": [
+        [
+          -0.15,
+          1.58,
+          0.08
+        ],
+        [
+          -0.22,
+          1.58,
+          -0.35
+        ],
+        [
+          -0.15,
+          1.58,
+          -1.45
+        ]
+      ],
+      "1-2": [
+        [
+          -0.15,
+          1.58,
+          -1.45
+        ]
+      ],
+      "2-3": [
+        [
+          -0.15,
+          1.58,
+          0.08
+        ],
+        [
+          -2.4,
+          1.58,
+          0.08
+        ],
+        [
+          -2.4,
+          1.58,
+          1.8
+        ]
+      ],
+      "3-4": [
+        [
+          -2.4,
+          1.58,
+          1.8
+        ],
+        [
+          -2.4,
+          1.58,
+          0.08
+        ],
+        [
+          -0.15,
+          1.58,
+          0.08
+        ],
+        [
+          2.55,
+          1.58,
+          0.08
+        ],
+        [
+          3.3,
+          1.57,
+          0.05
+        ],
+        [
+          3.92,
+          1.56,
+          0.05
+        ]
+      ],
+      "4-5": [
+        [
+          3.92,
+          1.56,
+          0.05
+        ],
+        [
+          3.3,
+          1.57,
+          0.05
+        ],
+        [
+          2.55,
+          1.58,
+          0.08
+        ],
+        [
+          -0.15,
+          1.58,
+          0.08
+        ],
+        [
+          -2.4,
+          1.58,
+          0.08
+        ],
+        [
+          -3.3,
+          1.57,
+          0.05
+        ],
+        [
+          -4.12,
+          1.57,
+          0.05
+        ]
+      ],
+      "5-6": [
+        [
+          -4.12,
+          1.57,
+          0.05
+        ],
+        [
+          -4.22,
+          1.57,
+          0.18
+        ],
+        [
+          -4.22,
+          1.56,
+          0.6
+        ]
+      ]
+    },
+    "navGraph": {
+      "nodes": {
+        "stop_0": [
+          1.62,
+          1.58,
+          -0.08
+        ],
+        "stop_1": [
+          -0.12,
+          1.58,
+          -2.85
+        ],
+        "stop_2": [
+          -0.22,
+          1.58,
+          -0.35
+        ],
+        "stop_3": [
+          -2.38,
+          1.58,
+          3.95
+        ],
+        "stop_4": [
+          4.18,
+          1.56,
+          -0.35
+        ],
+        "stop_5": [
+          -4.05,
+          1.56,
+          -0.38
+        ],
+        "stop_6": [
+          -4.24,
+          1.54,
+          0.84
+        ],
+        "foyer_mid": [
+          -2.4,
+          1.58,
+          1.8
+        ],
+        "hall_west": [
+          -2.4,
+          1.58,
+          0.08
+        ],
+        "hall_center": [
+          -0.15,
+          1.58,
+          0.08
+        ],
+        "hall_east": [
+          2.55,
+          1.58,
+          0.08
+        ],
+        "window_approach": [
+          -0.15,
+          1.58,
+          -1.45
+        ],
+        "master_d_mid": [
+          -3.3,
+          1.57,
+          0.05
+        ],
+        "master_entry": [
+          -4.12,
+          1.57,
+          0.05
+        ],
+        "mbath_d_pre": [
+          -4.22,
+          1.57,
+          0.18
+        ],
+        "mbath_d_mid": [
+          -4.22,
+          1.56,
+          0.6
+        ],
+        "suite2_d_mid": [
+          3.3,
+          1.57,
+          0.05
+        ],
+        "suite2_d_post": [
+          3.92,
+          1.56,
+          0.05
+        ]
+      },
+      "edges": [
+        [
+          "stop_3",
+          "foyer_mid"
+        ],
+        [
+          "foyer_mid",
+          "hall_west"
+        ],
+        [
+          "hall_west",
+          "hall_center"
+        ],
+        [
+          "hall_center",
+          "stop_2"
+        ],
+        [
+          "stop_2",
+          "window_approach"
+        ],
+        [
+          "window_approach",
+          "stop_1"
+        ],
+        [
+          "hall_center",
+          "stop_0"
+        ],
+        [
+          "stop_0",
+          "hall_east"
+        ],
+        [
+          "hall_center",
+          "hall_east"
+        ],
+        [
+          "hall_west",
+          "master_d_mid"
+        ],
+        [
+          "master_d_mid",
+          "master_entry"
+        ],
+        [
+          "master_entry",
+          "stop_5"
+        ],
+        [
+          "master_entry",
+          "mbath_d_pre"
+        ],
+        [
+          "mbath_d_pre",
+          "mbath_d_mid"
+        ],
+        [
+          "mbath_d_mid",
+          "stop_6"
+        ],
+        [
+          "hall_east",
+          "suite2_d_mid"
+        ],
+        [
+          "suite2_d_mid",
+          "suite2_d_post"
+        ],
+        [
+          "suite2_d_post",
+          "stop_4"
+        ]
+      ]
+    },
+    "mirrors": [
+      {
+        "id": "apt35_master_bath_mirror",
+        "pos": [
+          -4.58,
+          1.6,
+          2.582
+        ],
+        "size": [
+          0.85,
+          0.966
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "tint": "#DFDAD2"
+      }
+    ]
+  },
+  "apt-65": {
+    "id": "apt-65",
+    "lot": "63.03",
+    "floor": 65,
+    "bounds": [
+      -12.2,
+      12.2,
+      -6.9,
+      6.5
+    ],
+    "ceilingHeight": 3.25,
+    "hasCeilingMesh": true,
+    "panoramaRotationY": -0.35,
+    "dollhousePos": [
+      15.4,
+      16,
+      16.8
+    ],
+    "dollhouseTarget": [
+      0.4,
+      0.5,
+      0.5
+    ],
+    "aspect": 1.821,
+    "walls2d": [
+      [
+        [
+          0.0174,
+          0.9692
+        ],
+        [
+          0.0174,
+          0.4711
+        ]
+      ],
+      [
+        [
+          0.0174,
+          0.4711
+        ],
+        [
+          0.4047,
+          0.4711
+        ]
+      ],
+      [
+        [
+          0.4047,
+          0.4711
+        ],
+        [
+          0.4047,
+          0.2248
+        ]
+      ],
+      [
+        [
+          0.4047,
+          0.2248
+        ],
+        [
+          0.606,
+          0.2248
+        ]
+      ],
+      [
+        [
+          0.606,
+          0.2248
+        ],
+        [
+          0.606,
+          0.0261
+        ]
+      ],
+      [
+        [
+          0.606,
+          0.0261
+        ],
+        [
+          0.9688,
+          0.0261
+        ]
+      ],
+      [
+        [
+          0.0174,
+          0.6474
+        ],
+        [
+          0.6168,
+          0.6474
+        ]
+      ],
+      [
+        [
+          0.1834,
+          0.6474
+        ],
+        [
+          0.1834,
+          0.9692
+        ]
+      ],
+      [
+        [
+          0.3525,
+          0.6474
+        ],
+        [
+          0.3525,
+          0.9692
+        ]
+      ],
+      [
+        [
+          0.5353,
+          0.6474
+        ],
+        [
+          0.5353,
+          0.9692
+        ]
+      ],
+      [
+        [
+          0.1404,
+          0.4711
+        ],
+        [
+          0.1404,
+          0.6474
+        ]
+      ],
+      [
+        [
+          0.5092,
+          0.2332
+        ],
+        [
+          0.5092,
+          0.5326
+        ]
+      ],
+      [
+        [
+          0.5092,
+          0.5326
+        ],
+        [
+          0.6322,
+          0.5326
+        ]
+      ],
+      [
+        [
+          0.6322,
+          0.2332
+        ],
+        [
+          0.6322,
+          0.5326
+        ]
+      ],
+      [
+        [
+          0.7244,
+          0.0261
+        ],
+        [
+          0.7244,
+          0.5326
+        ]
+      ],
+      [
+        [
+          0.7244,
+          0.5326
+        ],
+        [
+          0.9718,
+          0.5326
+        ]
+      ],
+      [
+        [
+          0.7244,
+          0.2402
+        ],
+        [
+          0.9734,
+          0.2402
+        ]
+      ]
+    ],
+    "glass2d": [
+      [
+        [
+          0.0174,
+          0.9701
+        ],
+        [
+          0.9469,
+          0.9701
+        ]
+      ],
+      [
+        [
+          0.9469,
+          0.9701
+        ],
+        [
+          0.9609,
+          0.8234
+        ]
+      ],
+      [
+        [
+          0.9609,
+          0.8234
+        ],
+        [
+          0.9723,
+          0.6418
+        ]
+      ],
+      [
+        [
+          0.9723,
+          0.6418
+        ],
+        [
+          0.9769,
+          0.5229
+        ]
+      ],
+      [
+        [
+          0.9769,
+          0.5229
+        ],
+        [
+          0.9795,
+          0.3359
+        ]
+      ],
+      [
+        [
+          0.9795,
+          0.3359
+        ],
+        [
+          0.9781,
+          0.2167
+        ]
+      ],
+      [
+        [
+          0.9781,
+          0.2167
+        ],
+        [
+          0.9686,
+          0.0261
+        ]
+      ]
+    ],
+    "stops": [
+      {
+        "id": "living",
+        "nameRu": "Угловая гостиная",
+        "nameEn": "Corner Living Room",
+        "materialsRu": "Скульптурное кресло, диваны букле, травертин и авторская живопись на шпоне ореха",
+        "materialsEn": "Sculptural olive armchair, twin boucle sofas, travertine, statement art on fluted walnut",
+        "detailRu": "Панорамный угловой салон с обзором на парк и реку — тёплый свет, орех и мягкое букле.",
+        "detailEn": "Panoramic corner salon overlooking park and river — warm sunset light, smoked walnut, and boucle.",
+        "area": 44.6,
+        "pos": [
+          5.1,
+          1.56,
+          4.95
+        ],
+        "target": [
+          10.125,
+          1.42,
+          2.85
+        ],
+        "mapPos": [
+          0.835,
+          0.7481
+        ],
+        "mapTarget": [
+          0.915,
+          0.6978
+        ]
+      },
+      {
+        "id": "window",
+        "nameRu": "Угловое окно",
+        "nameEn": "Corner Window",
+        "materialsRu": "Моллированное остекление в пол, вид на парк «Красная Пресня» и Москву-реку",
+        "materialsEn": "Curved floor-to-ceiling glazing overlooking Krasnaya Presnya Park and Moskva River",
+        "detailRu": "Две линии панорамного остекления на 65-м этаже с живым параллаксом оконных стоек.",
+        "detailEn": "Dual floor-to-ceiling panoramic glass lines at the 65th floor with crisp skyline parallax.",
+        "area": 44.6,
+        "pos": [
+          9.15,
+          1.6,
+          3.6
+        ],
+        "target": [
+          12.75,
+          1.01,
+          5.4
+        ],
+        "mapPos": [
+          0.9273,
+          0.8993
+        ],
+        "mapTarget": [
+          1.0225,
+          0.8881
+        ]
+      },
+      {
+        "id": "dining",
+        "nameRu": "Столовая и кухня",
+        "nameEn": "Dining & Kitchen",
+        "materialsRu": "Овальный стол Calacatta, матовый копчёный орех, утопленная мойка и латунный подвес",
+        "materialsEn": "Oval Calacatta marble table, smoked walnut kitchen, recessed sink, brushed brass pendant",
+        "detailRu": "Обеденная группа на шесть персон и архитектурная кухня из ореха и мрамора Calacatta.",
+        "detailEn": "Six-seat Calacatta dining table paired with a smoked-walnut architectural kitchen.",
+        "area": 22.8,
+        "pos": [
+          4.725,
+          1.58,
+          4.575
+        ],
+        "target": [
+          1.275,
+          1.24,
+          4.2
+        ],
+        "mapPos": [
+          0.6322,
+          0.8153
+        ],
+        "mapTarget": [
+          0.5523,
+          0.7985
+        ]
+      },
+      {
+        "id": "hall",
+        "nameRu": "Холл",
+        "nameEn": "Gallery Hall",
+        "materialsRu": "Крупноформатный мрамор, авторская живопись, консоль травертин и встроенный орех",
+        "materialsEn": "Large-format marble, framed vertical painting, travertine console, walnut closets",
+        "detailRu": "Парадная галерея с тёплой арт-композицией связывает дневную и приватную части квартиры.",
+        "detailEn": "Marble entrance gallery linking the sunlit living pavilion with the private suites.",
+        "area": 22.4,
+        "pos": [
+          -0.825,
+          1.58,
+          1.2
+        ],
+        "target": [
+          -1.875,
+          1.44,
+          -1.8
+        ],
+        "mapPos": [
+          0.4631,
+          0.4347
+        ],
+        "mapTarget": [
+          0.4232,
+          0.3507
+        ]
+      },
+      {
+        "id": "study",
+        "nameRu": "Кабинет",
+        "nameEn": "Private Study",
+        "materialsRu": "Рабочий стол из ореха, поворотная лампа, библиотека и панорама парка",
+        "materialsEn": "Smoked walnut desk, articulated task lamp, library shelving, park horizon",
+        "detailRu": "Тихий кабинет с библиотекой и рабочим столом у южного витража над кронами парка.",
+        "detailEn": "Quiet south-facing study with walnut library shelving and executive workstation.",
+        "area": 16.5,
+        "pos": [
+          -1.2,
+          1.56,
+          2.775
+        ],
+        "target": [
+          -1.65,
+          1.24,
+          6.3
+        ],
+        "mapPos": [
+          0.4355,
+          0.8097
+        ],
+        "mapTarget": [
+          0.4324,
+          0.9552
+        ]
+      },
+      {
+        "id": "bedroom",
+        "nameRu": "Спальня",
+        "nameEn": "Master Bedroom",
+        "materialsRu": "Реечный орех, натуральный лён, гардеробная галерея, угловой вид",
+        "materialsEn": "Fluted walnut, natural linen, walk-in dressing gallery, east horizon",
+        "detailRu": "Приватная мастер-спальня с гардеробной галереей и изогнутым восточным витражом.",
+        "detailEn": "Private master suite accessed via a walnut dressing gallery, facing the curved east glazing.",
+        "area": 28.4,
+        "pos": [
+          6.375,
+          1.58,
+          -1.2
+        ],
+        "target": [
+          11.25,
+          1.3,
+          -1.35
+        ],
+        "mapPos": [
+          0.8627,
+          0.3899
+        ],
+        "mapTarget": [
+          0.9611,
+          0.3843
+        ]
+      },
+      {
+        "id": "bath",
+        "nameRu": "Ванная",
+        "nameEn": "Master Bathroom",
+        "materialsRu": "Ванна у панорамного окна, Calacatta, полые чаши, зеркало с отражением",
+        "materialsEn": "Window-side soaking tub, Calacatta marble, hollow vessel basins, real mirror",
+        "detailRu": "Мастер-ванная с окном в пол на 65-м этаже, двойной раковиной и ванной у стекла.",
+        "detailEn": "Windowed 65th-floor spa bathroom featuring a double vanity, real mirror, and freestanding tub.",
+        "area": 15.2,
+        "pos": [
+          7.05,
+          1.56,
+          -4.725
+        ],
+        "target": [
+          10.8,
+          1.18,
+          -4.425
+        ],
+        "mapPos": [
+          0.8658,
+          0.1381
+        ],
+        "mapTarget": [
+          0.9426,
+          0.1549
+        ]
+      }
+    ],
+    "transitions": {
+      "0-1": [
+        [
+          7.125,
+          1.58,
+          4.2
+        ]
+      ],
+      "1-2": [
+        [
+          7.125,
+          1.58,
+          4.2
+        ]
+      ],
+      "2-3": [
+        [
+          4.425,
+          1.58,
+          2.7
+        ],
+        [
+          4.35,
+          1.58,
+          1.35
+        ],
+        [
+          1.5,
+          1.58,
+          1.35
+        ]
+      ],
+      "3-4": [
+        [
+          -0.862,
+          1.57,
+          1.35
+        ],
+        [
+          -0.862,
+          1.57,
+          2.156
+        ]
+      ],
+      "4-5": [
+        [
+          -0.862,
+          1.57,
+          2.156
+        ],
+        [
+          -0.862,
+          1.57,
+          1.35
+        ],
+        [
+          4.35,
+          1.58,
+          1.35
+        ],
+        [
+          4.35,
+          1.58,
+          -1.2
+        ],
+        [
+          5.475,
+          1.58,
+          -1.2
+        ]
+      ],
+      "5-6": [
+        [
+          7.125,
+          1.57,
+          -2.175
+        ],
+        [
+          7.125,
+          1.57,
+          -3.281
+        ]
+      ]
+    },
+    "navGraph": {
+      "nodes": {
+        "stop_0": [
+          5.1,
+          1.56,
+          4.95
+        ],
+        "stop_1": [
+          9.15,
+          1.6,
+          3.6
+        ],
+        "stop_2": [
+          4.725,
+          1.58,
+          4.575
+        ],
+        "stop_3": [
+          -0.825,
+          1.58,
+          1.2
+        ],
+        "stop_4": [
+          -1.2,
+          1.56,
+          2.775
+        ],
+        "stop_5": [
+          6.375,
+          1.58,
+          -1.2
+        ],
+        "stop_6": [
+          7.05,
+          1.56,
+          -4.725
+        ],
+        "living_mid": [
+          7.125,
+          1.58,
+          4.2
+        ],
+        "dining_arch": [
+          4.425,
+          1.58,
+          2.7
+        ],
+        "corr_east_hub": [
+          4.35,
+          1.58,
+          1.35
+        ],
+        "corr_mid": [
+          1.5,
+          1.58,
+          1.35
+        ],
+        "study_d_pre": [
+          -0.862,
+          1.57,
+          1.35
+        ],
+        "study_d_mid": [
+          -0.862,
+          1.57,
+          2.156
+        ],
+        "dress_mid": [
+          4.35,
+          1.58,
+          -1.2
+        ],
+        "master_d_mid": [
+          5.475,
+          1.58,
+          -1.2
+        ],
+        "spa_d_pre": [
+          7.125,
+          1.57,
+          -2.175
+        ],
+        "spa_d_mid": [
+          7.125,
+          1.57,
+          -3.281
+        ]
+      },
+      "edges": [
+        [
+          "stop_0",
+          "living_mid"
+        ],
+        [
+          "living_mid",
+          "stop_1"
+        ],
+        [
+          "stop_0",
+          "stop_2"
+        ],
+        [
+          "living_mid",
+          "stop_2"
+        ],
+        [
+          "stop_2",
+          "dining_arch"
+        ],
+        [
+          "dining_arch",
+          "corr_east_hub"
+        ],
+        [
+          "corr_east_hub",
+          "corr_mid"
+        ],
+        [
+          "corr_mid",
+          "study_d_pre"
+        ],
+        [
+          "study_d_pre",
+          "stop_3"
+        ],
+        [
+          "study_d_pre",
+          "study_d_mid"
+        ],
+        [
+          "study_d_mid",
+          "stop_4"
+        ],
+        [
+          "corr_east_hub",
+          "dress_mid"
+        ],
+        [
+          "dress_mid",
+          "master_d_mid"
+        ],
+        [
+          "master_d_mid",
+          "stop_5"
+        ],
+        [
+          "stop_5",
+          "spa_d_pre"
+        ],
+        [
+          "spa_d_pre",
+          "spa_d_mid"
+        ],
+        [
+          "spa_d_mid",
+          "stop_6"
+        ]
+      ]
+    },
+    "mirrors": [
+      {
+        "id": "apt65_master_bath_mirror",
+        "pos": [
+          9.075,
+          1.6,
+          -3.473
+        ],
+        "size": [
+          1.642,
+          0.966
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "tint": "#DFDAD2"
+      }
+    ]
+  }
+}
