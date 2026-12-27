@@ -3,10 +3,10 @@
     "name": "ALTUM PARK",
     "taglineRu": "Выше парка и линии горизонта",
     "taglineEn": "Rise Above the Park",
-    "locationRu": "Москва, Краснопресненская наб., 14А · у парка «Красная Пресня»",
-    "locationEn": "Moscow, Krasnopresnenskaya Emb., 14A · Beside Krasnaya Presnya Park",
-    "disclaimerRu": "Концепт-проект для портфолио на основе открытых архитектурных планировок. Вымышленный бренд, не является публичной офертой.",
-    "disclaimerEn": "Portfolio concept project based on open architectural floorplans. Fictional brand, not a public offer."
+    "locationRu": "Москва · у парка «Красная Пресня»",
+    "locationEn": "Moscow · Krasnaya Presnya Park",
+    "disclaimerRu": "ALTUM PARK — концепт вымышленного жилого комплекса. Виды из окон и интерьеры созданы для демонстрации. Продажи не ведутся.",
+    "disclaimerEn": "ALTUM PARK is a fictional residential development. Interiors and views are illustrative. No residences are offered for sale."
   },
   "metrics": {
     "floors": 70,
@@ -19,24 +19,24 @@
     "elevatorSpeedMs": 7
   },
   "contacts": {
-    "phoneDisplay": "+7 (495) 000-29-50",
-    "phoneHref": "tel:+74950002950",
-    "email": "concierge@altumpark.demo",
+    "phoneDisplay": "",
+    "phoneHref": "",
+    "email": "",
     "telegramHandle": "",
     "telegramUrl": "",
     "authorTelegramUrl": "",
-    "whatsappDisplay": "+7 (495) 000-29-50 (WhatsApp)",
-    "whatsappUrl": "https://wa.me/74950002950",
-    "salesGalleryRu": "Шоурум продаж: Москва, Пресненская наб., стр. 14А (ежедневно 10:00–21:00)",
-    "salesGalleryEn": "Private Gallery: Moscow, Presnenskaya Emb., 14A (daily 10:00–21:00)"
+    "whatsappDisplay": "",
+    "whatsappUrl": "",
+    "salesGalleryRu": "",
+    "salesGalleryEn": ""
   },
   "legal": {
-    "companyNameRu": "ООО «АЛТУМ ПАРК ДЕВЕЛОПМЕНТ» (демо-реквизиты)",
-    "companyNameEn": "ALTUM PARK DEVELOPMENT LLC (demo entity)",
-    "inn": "7703000000",
-    "ogrn": "1267700000000",
-    "addressRu": "123100, г. Москва, Краснопресненская наб., д. 14А, оф. 1201 (демо)",
-    "addressEn": "123100, Moscow, Krasnopresnenskaya Emb., 14A, office 1201 (demo)"
+    "companyNameRu": "",
+    "companyNameEn": "",
+    "inn": "",
+    "ogrn": "",
+    "addressRu": "",
+    "addressEn": ""
   },
   "integrations": {
     "webhookUrl": "",
